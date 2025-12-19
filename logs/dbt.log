@@ -1,0 +1,47 @@
+==================== 2025-12-18T04:46:47.962516Z | 019b2fc8-3279-7672-87e1-a579a34c1407 ====================
+Installing dbt project and profile setup
+04:46:47.993746 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+04:46:47.994570 [info ]: Success Project created successfully!
+04:46:47.994707 [info ]: Info Project name: jaffle_shop
+04:46:47.994928 [info ]: Info Project directory: jaffle_shop
+04:46:47.995226 [info ]: Info Setting up your profile...
+04:46:48.024819 [info ]: Info Creating new profile...
+04:47:17.489238 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+==================== 2025-12-18T04:50:45.435089Z | 019b2fcb-d237-7383-9004-efe9f54d4ef3 ====================
+Installing dbt project and profile setup
+04:50:45.435760 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_1' instead
+04:50:45.447995 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+04:50:45.448137 [info ]: Success Project created successfully!
+04:50:45.448197 [info ]: Info Project name: jaffle_shop_1
+04:50:45.448275 [info ]: Info Project directory: jaffle_shop_1
+04:50:45.448356 [info ]: Info Setting up your profile...
+04:50:45.449359 [info ]: Info Creating new profile...
+04:51:11.004215 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+05:01:54.132816 [info ]: Success Profile written to /home/divya/.dbt/profiles.yml
+05:01:54.133992 [info ]: Validating profile inputs, adapters, and connection
+
+dbt-fusion 2.0.0-preview.86
+05:01:54.141303 [info ]: Started loading project
+   Loading ~/.dbt/profiles.yml
+05:01:54.185963 [info ]: Finished loading project [  0.04s]
+05:01:54.188420 [info ]: Started debugging
+05:01:54.188537 [info ]: Debugging profile: dev
+05:01:54.188655 [info ]: Debugging dbt version: 2.0.0-preview.86
+05:01:54.188787 [info ]: Debugging platform: linux x86_64 (unix)
+05:01:54.189410 [info ]: Debugging adapter type: bigquery (remote)
+05:01:54.206628 [info ]: Debugging dependencies:
+  git: OK
+05:01:54.213180 [info ]: Debugging connection:
+  "database": "project2-dsai",
+  "schema": "dbt_dev",
+  "method": "service-account",
+  "location": "us",
+  "dataproc_batch": null
+05:01:57.811889 [debug]: Query executed on node unknown:
+select 1 as id
+05:01:57.818295 [info ]: Debugging connection test: OK
+05:01:57.819806 [info ]: Debugged All checks passed!
+05:01:57.819935 [info ]: Finished debugging [  3.63s]
+05:01:58.985230 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully for target 'dev' [11m 14s]

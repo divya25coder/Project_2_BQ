@@ -5,13 +5,15 @@ from concurrent.futures import ThreadPoolExecutor
 from kaggle.api.kaggle_api_extended import KaggleApi
 from google.cloud import storage
 
+#Divya
 # --- CONFIGURATION ---
-KAGGLE_DATASET = "olistbr/brazilian-ecommerce"
-LOCAL_DOWNLOAD_PATH = "./temp_data"
-GCS_BUCKET_NAME = "dsai2-olist-raw-data"    # Your GCS Bucket Name
+KAGGLE_DATASET = "divya25dec/olist-kaggle"
+LOCAL_DOWNLOAD_PATH = "/home/divya/Project_2_BQ/temp_data"
+GCS_BUCKET_NAME = "dsai2-olist-raw-dataaa"    # Your GCS Bucket Name
 GCS_DESTINATION_FOLDER = "raw/olist/"      # Folder inside the bucket
-GCP_KEY_PATH = "stellar-verve-478012-n6-5c79fd657d1a.json"              # Path to your Service Account Key
+GCP_KEY_PATH = "/home/divya/Project_2_BQ/project2-dsai-6735d0357b0c.json"
 
+             
 def download_from_kaggle():
     """Authenticates and downloads dataset from Kaggle."""
     print("--- Step 1: Authenticating with Kaggle ---")

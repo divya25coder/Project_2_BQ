@@ -16,6 +16,7 @@ Prerequisites
 
 ### Creat a bucket in google cloud storage
 - bucketname:  dsai2-olist-raw-data
+'dsai2-olist-raw-dataa'
 
   Grant acces  storage storage object admin using IAM
 
@@ -31,7 +32,7 @@ Prerequisites
    # --- CONFIGURATION ---
    KAGGLE_DATASET = "olistbr/brazilian-ecommerce"
    LOCAL_DOWNLOAD_PATH = "./temp_data"
-   GCS_BUCKET_NAME = "dsai2-olist-raw-data"    # Your GCS Bucket Name
+   GCS_BUCKET_NAME = "dsai2-olist-raw-data"    # Your GCS Bucket Name  
    GCS_DESTINATION_FOLDER = "raw/olist/"      # Folder inside the bucket
    GCP_KEY_PATH = "stellar-verve-478012-n6-5c79fd657d1a.json"              # Path to your Service Account Key
 ```
@@ -53,6 +54,7 @@ Prerequisites
 ( Enter the project name as Melt). It will create a folder \Melt
 
   `cd Melt`
+  # meltano add utility dbt-bigquery
 
   `meltano invoke dbt-bigquery:initialize`
 
@@ -510,3 +512,4 @@ creates dim and fact table in bigQuery
 
 
 ## Data Analytics and visualization
+streamlit run dashboard.py

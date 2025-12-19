@@ -44,4 +44,5 @@ dependencies:
     - thriftpy2==0.4.16
     - kaggle==1.5.13
     - seaborn
-    - db-dtypes                  
+    - db-dtypes
+    - streamlit                 

@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: olist_raw  
+    database: project2-dsai  
+    schema: olist_raw # Where Meltano loaded the data
+    tables:
+      - name: orders
+      - name: order_items
+      - name: products
+      - name: customers
+      - name: sellers
+      - name: geolocation
+      - name: payments
+      - name: reviews
+      - name: category_translation

@@ -1,0 +1,15 @@
+# transform/profiles/bigquery/profiles.yml
+meltano:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      # These env_vars are standard for Meltano dbt-bigquery
+      project: project2-dsai
+      dataset: dbt_dev
+      keyfile: /home/divya/Project_2_BQ/project2-dsai-6735d0357b0c.json
+      threads: 1
+      timeout_seconds: 300
+      location: US
+      priority: interactive

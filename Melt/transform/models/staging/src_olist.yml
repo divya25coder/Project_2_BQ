@@ -1,0 +1,85 @@
+version: 2
+
+sources:
+  - name: olist_raw
+    database: project2-dsai # <--- Replace with your GCP Project ID
+    schema: olist_raw          # The dataset in BigQuery
+    loader: gcs_external
+    
+    tables:
+      # 1. Orders
+      - name: orders
+        description: "Raw orders data from GCS"
+        external:
+          location: "gs://dsai2-olist-raw-dataaa/raw/olist/olist_orders_dataset.csv"
+          options:
+            format: csv
+            skip_leading_rows: 1
+            allow_jagged_rows: true
+            quote: '"'
+
+      # 2. Customers (Repeat for other files in your screenshot)
+      - name: customers
+        external:
+          location: "gs://dsai2-olist-raw-dataaa/raw/olist/olist_customers_dataset.csv"
+          options:
+            format: csv
+            skip_leading_rows: 1
+      
+      # 3. Geolocation (Repeat for other files in your screenshot)
+      - name: geolocation
+        external:
+          location: "gs://dsai2-olist-raw-dataaa/raw/olist/olist_geolocation_dataset.csv"
+          options:
+            format: csv
+            skip_leading_rows: 1
+
+      # 4. Order_items (Repeat for other files in your screenshot)
+      - name: order_items
+        external:
+          location: "gs://dsai2-olist-raw-dataaa/raw/olist/olist_order_items_dataset.csv"
+          options:
+            format: csv
+            skip_leading_rows: 1
+
+      # 5. Payments (Repeat for other files in your screenshot)
+      - name: payments
+        external:
+          location: "gs://dsai2-olist-raw-dataaa/raw/olist/olist_order_payments_dataset.csv"
+          options:
+            format: csv
+            skip_leading_rows: 1
+
+      # 6. Reviews (Repeat for other files in your screenshot)
+      - name: reviews
+        external:
+          location: "gs://dsai2-olist-raw-dataaa/raw/olist/olist_order_reviews_dataset.csv"
+          options:
+            format: csv
+            skip_leading_rows: 1
+            allow_quoted_newlines: true  # <--- THIS IS THE MISSING LINE
+            quote: '"' # Ensures it knows what quote character to use
+
+      # 7. Products (Repeat for other files in your screenshot)
+      - name: products
+        external:
+          location: "gs://dsai2-olist-raw-dataaa/raw/olist/olist_products_dataset.csv"
+          options:
+            format: csv
+            skip_leading_rows: 1
+
+      # 8. Sellers (Repeat for other files in your screenshot)
+      - name: sellers
+        external:
+          location: "gs://dsai2-olist-raw-dataaa/raw/olist/olist_sellers_dataset.csv"
+          options:
+            format: csv
+            skip_leading_rows: 1
+
+      # 9. Product Category Name Translation (Repeat for other files in your screenshot)
+      - name: category_translation
+        external:
+          location: "gs://dsai2-olist-raw-dataaa/raw/olist/product_category_name_translation.csv"
+          options:
+            format: csv
+            skip_leading_rows: 1

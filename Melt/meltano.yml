@@ -1,0 +1,20 @@
+version: 1
+default_environment: dev
+project_id: bc2fc2e0-77c9-4883-be67-a236b19c331f
+environments:
+- name: dev
+- name: staging
+- name: prod
+plugins:
+  utilities:
+  - name: dbt-bigquery
+    variant: dbt-labs
+    pip_url: dbt-core dbt-bigquery meltano-dbt-ext~=0.3.0
+    config:
+      keyfile: project2-dsai-6735d0357b0c.json
+      project: project2-dsai
+      dataset: dbt_dev
+    commands:
+      run-operation:
+        args: run-operation
+        description: Run a specific dbt operation macro
