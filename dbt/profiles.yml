@@ -7,6 +7,6 @@ olist_analytics:
       project: project2-dsai
       dataset: olist_raw
       threads: 1
-      keyfile: /home/divya/Project_2_BQ/project2-dsai-6735d0357b0c.json
+      keyfile: /home/divya/Project_2_BQ/project2-dsai-a84ab3bc90ea.json
       timeout_seconds: 300
       location: US

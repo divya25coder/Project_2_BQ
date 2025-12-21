@@ -8,7 +8,7 @@ meltano:
       # These env_vars are standard for Meltano dbt-bigquery
       project: project2-dsai
       dataset: dbt_dev
-      keyfile: /home/divya/Project_2_BQ/project2-dsai-6735d0357b0c.json
+      keyfile: /home/divya/Project_2_BQ/project2-dsai-a84ab3bc90ea.json
       threads: 1
       timeout_seconds: 300
       location: US

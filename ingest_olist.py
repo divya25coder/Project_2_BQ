@@ -11,7 +11,7 @@ KAGGLE_DATASET = "divya25dec/olist-kaggle"
 LOCAL_DOWNLOAD_PATH = "/home/divya/Project_2_BQ/temp_data"
 GCS_BUCKET_NAME = "dsai2-olist-raw-dataaa"    # Your GCS Bucket Name
 GCS_DESTINATION_FOLDER = "raw/olist/"      # Folder inside the bucket
-GCP_KEY_PATH = "/home/divya/Project_2_BQ/project2-dsai-6735d0357b0c.json"
+GCP_KEY_PATH = "/home/divya/Project_2_BQ/project2-dsai-a84ab3bc90ea.json"
 
              
 def download_from_kaggle():
